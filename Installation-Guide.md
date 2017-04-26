@@ -1,15 +1,15 @@
 
 ## Adding to Umbraco
-Adding the Sort in Place package to Umbraco uses the same steps as any other package, which are recreated here for your convenience.
+You can add the Sortable Drag and Drop Media package to Umbraco using the same steps as any other package, which are recreated here for your convenience.
 
-1. Download the [package zip file](https://github.com/Offroadcode/Sort-in-Place/blob/master/src/pkg/SortInPlace_1.0.0.zip).
+1. Download the [package zip file](https://github.com/Offroadcode/Sortable-Drag-and-Drop-Media/blob/master/src/pkg/SortableDragAndDropMedia_1.0.0.zip).
 2. In your Umbraco back office, navigate to Developer > Packages and click the "Install Local" icon in the upper right of the page.
 3. Either drag the zip file onto the provided frame or click on the "or click here to choose files" link and select the zip file using your file explorer.
 4. Accept the terms of use and hit "Install Package". Hit "Finish" once prompted.
 
-## Configuring A Media Folder To Use Sort in Place
+## Configuring A Media Folder To Use Sortable Drag & Drop Media
 
-Once you've installed Sort in Place you can substitute the standard Umbraco grid list view for your media items with it after a bit of configuration.
+Once you've installed Sortable Drag & Drop Media you can substitute the standard Umbraco grid list view for your media items with it after a bit of configuration.
 
 1. In the "Settings" page, navigate to "Media Types".
 2. Click on the "..." to the right of "Media Types" and select a "Media Type" and hit "Create".
