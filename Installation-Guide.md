@@ -16,7 +16,7 @@ Once you've installed Sort in Place you can substitute the standard Umbraco grid
 3. Set up your media type with the name of your choice.
 4. Add a new tab, such as "Content", and in the tab click "Add Property". Name it as you wish and click "Add Editor."
 5. Select "List View - Media" from the available editors and hit "Submit", then select the gear icon for the property editor.
-6. Click "Add Layouts" under Layouts, add a name of your choice, and insert "/App_Plugins/SortInPlace/views/sortInPlaceView.html" in the Layout Path.
+6. Click "Add Layouts" under Layouts, add a name of your choice, and insert "/App_Plugins/SortableDragAndDropMedia/views/SortableDragAndDropMediaView.html" in the Layout Path.
 7. Remove the other list views if you don't wish to use them (We recommend at least removing "Grid") before submitting the new property to close the dialog.
 8. Make sure your media folder has permission to be wherever you need it in the media tree and that you've established allowed child node types via the "Permissions" configuration you can reach via the icon in the upper right.
 
